@@ -1,0 +1,6 @@
+body{font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222;background:#fffaf2}
+header{display:flex;align-items:center;gap:16px}
+header img{width:88px;height:88px;border-radius:50%}
+h1{margin:0;font-size:1.8rem}
+a{color:#5A1496}
+footer{margin-top:48px;font-size:.9rem;color:#666}
